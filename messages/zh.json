@@ -4,7 +4,7 @@
     "description": "查看哪些 Builder 被授权向你的交易收费 — 随时一键撤销。"
   },
   "header": {
-    "title": "Hyperliquid Builder Lens",
+    "title": "Hyperliquid Builder Watch",
     "langSwitch": "English"
   },
   "addressInput": {
