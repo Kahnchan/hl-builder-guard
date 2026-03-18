@@ -1,41 +1,64 @@
 {
   "app": {
-    "title": "Hyperliquid Builder Fee 管理器",
-    "description": "查看和管理您在 Hyperliquid 上已授权的 Builder Fee"
+    "title": "Builder Code 授权管理",
+    "description": "查看哪些 Builder 被授权向你的交易收费 — 随时一键撤销。"
   },
   "header": {
-    "title": "HL Builder Fee",
+    "title": "Hyperliquid 授权管家",
     "langSwitch": "English"
   },
   "addressInput": {
     "placeholder": "输入钱包地址 (0x...)",
     "queryButton": "查询",
     "invalidAddress": "无效的以太坊地址",
-    "readOnlyHint": "当前连接钱包与查询地址不同 — 仅可查看"
+    "readOnlyHint": "正在查看其他地址 — 连接钱包以管理授权"
   },
   "table": {
     "builderAddress": "Builder 地址",
-    "name": "名称",
-    "feeRate": "费率",
+    "name": "Builder",
+    "feeRate": "最高费率",
     "action": "操作",
-    "remove": "移除",
+    "remove": "撤销",
     "unknown": "未知",
-    "noData": "未找到已授权的 Builder",
-    "loading": "加载中...",
-    "error": "获取 Builder 列表失败"
+    "noData": "未找到 Builder Code 授权",
+    "loading": "加载授权列表...",
+    "error": "获取 Builder Code 授权失败"
+  },
+  "card": {
+    "title": "Builder Code 授权"
   },
   "dialog": {
-    "title": "移除 Builder 授权",
-    "description": "确认撤销以下 Builder 的费用授权：",
+    "title": "撤销 Builder 授权",
+    "description": "将撤销该 Builder Code 授权，并将最高费率设为 0%。",
     "builderLabel": "Builder",
-    "feeLabel": "当前费率",
-    "confirm": "确认移除",
+    "nameLabel": "名称",
+    "feeLabel": "当前最高费率",
+    "confirm": "确认撤销",
     "cancel": "取消",
     "signing": "签名中..."
   },
   "toast": {
-    "removeSuccess": "Builder 授权已成功移除",
-    "removeError": "移除 Builder 授权失败",
-    "signError": "签名被拒绝或失败"
+    "removeSuccess": "Builder Code 授权已撤销",
+    "removeError": "撤销授权失败",
+    "signError": "签名被拒绝"
+  },
+  "feeCard": {
+    "title": "Hyperliquid 收费说明",
+    "hlTaker": "基础吃单费率",
+    "hlMaker": "基础挂单费率",
+    "formula": "总费率计算公式",
+    "formulaWithBuilder": "已含最高 Builder 费率",
+    "totalTaker": "总吃单费率",
+    "totalMaker": "总挂单费率",
+    "withBuilder": "你的实际费率（按已授权最高 Builder 费率计算）",
+    "perMillion": "每 100 万交易量，吃单约需支付 {taker} 手续费，挂单约需支付 {maker}（仅 Hyperliquid 基础费率）。",
+    "perMillionWithBuilder": "每 100 万交易量，吃单约需支付 {taker} 手续费，挂单约需支付 {maker}（含 Builder 费率）。",
+    "explanation": "Hyperliquid 根据你过去 14 天的交易量档位收取基础手续费。在此基础上，你授权的 Builder 可额外收取不超过你设定上限的费用 — 两者叠加即为每笔交易的实际总费率。"
+  },
+  "wallet": {
+    "connect": "连接钱包",
+    "connecting": "连接中...",
+    "queryMine": "查询我的地址",
+    "disconnect": "断开连接"
   }
 }

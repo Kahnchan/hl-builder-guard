@@ -1,23 +1,29 @@
 'use client';
 
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { useSignTypedData, useAccount } from 'wagmi';
+import { useSignTypedData } from 'wagmi';
 import { buildEip712Domain, eip712Types, buildRevokeMessage, submitRevokeToHL } from '@/lib/eip712';
+
+async function getWalletChainId(): Promise<number> {
+  // Read chainId directly from the provider to avoid wagmi connector.getChainId() issues
+  const ethereum = (window as { ethereum?: { request: (args: { method: string }) => Promise<string> } }).ethereum;
+  if (ethereum) {
+    const hex = await ethereum.request({ method: 'eth_chainId' });
+    return parseInt(hex, 16);
+  }
+  return 1; // fallback to mainnet
+}
 
 export function useRevokeBuilder() {
   const queryClient = useQueryClient();
   const { signTypedDataAsync } = useSignTypedData();
-  const { chainId } = useAccount();
 
   return useMutation({
     mutationFn: async (builderAddress: string) => {
-      if (!chainId) throw new Error('Wallet not connected');
-
+      const chainId = await getWalletChainId();
       const nonce = Date.now();
       const domain = buildEip712Domain(chainId);
       const message = buildRevokeMessage(builderAddress, nonce);
-
-      console.log('[RevokeBuilder] signing with chainId:', chainId);
 
       const signature = await signTypedDataAsync({
         domain,

@@ -5,7 +5,7 @@ import { useTranslations } from 'next-intl';
 import { useRouter, usePathname } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 
-export function Header({ locale }: { locale: string }) {
+export function Header({ locale, onQueryMyAddress }: { locale: string; onQueryMyAddress?: (address: string) => void }) {
   const t = useTranslations('header');
   const router = useRouter();
   const pathname = usePathname();
@@ -30,7 +30,7 @@ export function Header({ locale }: { locale: string }) {
           >
             {t('langSwitch')}
           </Button>
-          <ConnectButton />
+          <ConnectButton onQueryMyAddress={onQueryMyAddress} />
         </div>
       </div>
     </header>

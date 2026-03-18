@@ -1,41 +1,64 @@
 {
   "app": {
-    "title": "Hyperliquid Builder Fee Manager",
-    "description": "View and manage your approved builder fee authorizations on Hyperliquid"
+    "title": "Builder Code Approvals",
+    "description": "See which builders are authorized to charge fees on your trades — revoke any approval instantly."
   },
   "header": {
-    "title": "HL Builder Fee",
+    "title": "Hyperliquid Builder Guard",
     "langSwitch": "中文"
   },
   "addressInput": {
     "placeholder": "Enter wallet address (0x...)",
     "queryButton": "Query",
     "invalidAddress": "Invalid Ethereum address",
-    "readOnlyHint": "Connected wallet differs from queried address — view only"
+    "readOnlyHint": "Viewing another address — connect your wallet to manage approvals"
   },
   "table": {
     "builderAddress": "Builder Address",
-    "name": "Name",
-    "feeRate": "Fee Rate",
+    "name": "Builder",
+    "feeRate": "Max Fee Rate",
     "action": "Action",
-    "remove": "Remove",
+    "remove": "Revoke",
     "unknown": "Unknown",
-    "noData": "No approved builders found",
-    "loading": "Loading builders...",
-    "error": "Failed to fetch builders"
+    "noData": "No builder code approvals found",
+    "loading": "Loading approvals...",
+    "error": "Failed to fetch builder code approvals"
+  },
+  "card": {
+    "title": "Builder Code Approvals"
   },
   "dialog": {
-    "title": "Remove Builder Authorization",
-    "description": "Are you sure you want to revoke the builder fee authorization for:",
+    "title": "Revoke Builder Approval",
+    "description": "This will revoke the builder code approval and set the max fee rate to 0%.",
     "builderLabel": "Builder",
-    "feeLabel": "Current Fee Rate",
-    "confirm": "Confirm Remove",
+    "nameLabel": "Name",
+    "feeLabel": "Current Max Fee Rate",
+    "confirm": "Revoke Approval",
     "cancel": "Cancel",
     "signing": "Signing..."
   },
   "toast": {
-    "removeSuccess": "Builder authorization removed successfully",
-    "removeError": "Failed to remove builder authorization",
-    "signError": "Signature rejected or failed"
+    "removeSuccess": "Builder code approval revoked",
+    "removeError": "Failed to revoke builder approval",
+    "signError": "Signature rejected"
+  },
+  "feeCard": {
+    "title": "Hyperliquid Fee Structure",
+    "hlTaker": "Base Taker Fee",
+    "hlMaker": "Base Maker Fee",
+    "formula": "Total Fee Formula",
+    "formulaWithBuilder": "max builder fee included",
+    "totalTaker": "Total Taker",
+    "totalMaker": "Total Maker",
+    "withBuilder": "Your effective rates (highest approved builder fee applied)",
+    "perMillion": "Every $1M in trading volume costs ~{taker} as a taker, or ~{maker} as a maker (Hyperliquid base fee only).",
+    "perMillionWithBuilder": "Every $1M in trading volume costs ~{taker} as a taker, or ~{maker} as a maker (including builder fee).",
+    "explanation": "Hyperliquid charges a base trading fee determined by your 14-day volume tier. On top of that, any approved builder may charge an additional fee up to the rate you authorized — both fees are deducted from each trade."
+  },
+  "wallet": {
+    "connect": "Connect Wallet",
+    "connecting": "Connecting...",
+    "queryMine": "Query My Address",
+    "disconnect": "Disconnect"
   }
 }

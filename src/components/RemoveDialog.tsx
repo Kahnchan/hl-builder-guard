@@ -58,20 +58,20 @@ export function RemoveDialog({ builder, open, onOpenChange }: RemoveDialogProps)
           <AlertDialogDescription>
             {t('description')}
           </AlertDialogDescription>
-          <div className="rounded-md bg-muted p-3 space-y-2 text-sm mt-3">
-            <div className="flex justify-between">
-              <span className="text-muted-foreground">{t('builderLabel')}</span>
-              <span className="font-mono text-xs break-all">{builder.address}</span>
+          <div className="mt-4 w-full rounded-lg bg-muted/50 text-sm">
+            <div className="px-4 pt-4 pb-3 border-b border-border/60">
+              <p className="text-xs text-muted-foreground mb-1.5">{t('builderLabel')}</p>
+              <p className="font-mono text-xs break-all text-foreground">{builder.address}</p>
             </div>
             {builder.refCode && (
-              <div className="flex justify-between items-center">
-                <span className="text-muted-foreground">Name</span>
-                <Badge variant="secondary">{builder.refCode}</Badge>
+              <div className="flex items-center justify-between px-4 py-3 border-b border-border/60">
+                <span className="text-muted-foreground">{t('nameLabel')}</span>
+                <span className="font-medium">{builder.refCode}</span>
               </div>
             )}
-            <div className="flex justify-between">
+            <div className="flex items-center justify-between px-4 py-3">
               <span className="text-muted-foreground">{t('feeLabel')}</span>
-              <span>{feeDisplay}</span>
+              <span className="font-medium tabular-nums">{feeDisplay}</span>
             </div>
           </div>
         </AlertDialogHeader>

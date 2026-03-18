@@ -5,6 +5,8 @@ import { useAccount } from 'wagmi';
 import { useTranslations } from 'next-intl';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
+import { Alert, AlertDescription } from '@/components/ui/alert';
+import { Info } from 'lucide-react';
 import { isAddress } from 'viem';
 
 interface AddressInputProps {
@@ -24,7 +26,7 @@ export function AddressInput({ onQuery, queriedAddress }: AddressInputProps) {
       setInput(walletAddress);
       onQuery(walletAddress);
     }
-  }, [walletAddress]);
+  }, [walletAddress, onQuery]);
 
   function handleQuery() {
     const trimmed = input.trim();
@@ -38,11 +40,10 @@ export function AddressInput({ onQuery, queriedAddress }: AddressInputProps) {
 
   const isReadOnly =
     Boolean(queriedAddress) &&
-    Boolean(walletAddress) &&
-    queriedAddress.toLowerCase() !== walletAddress!.toLowerCase();
+    (!walletAddress || queriedAddress.toLowerCase() !== walletAddress.toLowerCase());
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-6">
       <div className="flex gap-2">
         <Input
           placeholder={t('placeholder')}
@@ -58,7 +59,10 @@ export function AddressInput({ onQuery, queriedAddress }: AddressInputProps) {
       </div>
       {error && <p className="text-sm text-destructive">{error}</p>}
       {isReadOnly && (
-        <p className="text-sm text-muted-foreground">{t('readOnlyHint')}</p>
+        <Alert className="border-blue-500/30 bg-blue-500/10 text-blue-300 py-3">
+          <Info className="h-4 w-4 text-blue-400" />
+          <AlertDescription className="text-sm text-blue-300">{t('readOnlyHint')}</AlertDescription>
+        </Alert>
       )}
     </div>
   );

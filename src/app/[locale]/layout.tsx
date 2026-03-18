@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin']
 const locales = ['en', 'zh'];
 
 export const metadata: Metadata = {
-  title: 'HL Builder Fee Manager',
-  description: 'View and manage your Hyperliquid builder fee authorizations',
+  title: 'Hyperliquid Builder Guard',
+  description: 'See which builders can charge fees on your Hyperliquid trades — revoke any approval instantly.',
 };
 
 export default async function LocaleLayout({

@@ -55,8 +55,6 @@ export async function submitRevokeToHL(
     signature: { r, s, v: Number(v) },
   };
 
-  console.log('[HL Exchange] payload:', JSON.stringify(payload, null, 2));
-
   const res = await fetch(HL_EXCHANGE, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -64,7 +62,6 @@ export async function submitRevokeToHL(
   });
 
   const text = await res.text();
-  console.log('[HL Exchange] response:', res.status, text);
 
   if (!res.ok) {
     throw new Error(`Exchange API ${res.status}: ${text}`);
