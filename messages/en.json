@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "Hyperliquid Builder Fee Manager",
+    "description": "View and manage your approved builder fee authorizations on Hyperliquid"
+  },
+  "header": {
+    "title": "HL Builder Fee",
+    "langSwitch": "中文"
+  },
+  "addressInput": {
+    "placeholder": "Enter wallet address (0x...)",
+    "queryButton": "Query",
+    "invalidAddress": "Invalid Ethereum address",
+    "readOnlyHint": "Connected wallet differs from queried address — view only"
+  },
+  "table": {
+    "builderAddress": "Builder Address",
+    "name": "Name",
+    "feeRate": "Fee Rate",
+    "action": "Action",
+    "remove": "Remove",
+    "unknown": "Unknown",
+    "noData": "No approved builders found",
+    "loading": "Loading builders...",
+    "error": "Failed to fetch builders"
+  },
+  "dialog": {
+    "title": "Remove Builder Authorization",
+    "description": "Are you sure you want to revoke the builder fee authorization for:",
+    "builderLabel": "Builder",
+    "feeLabel": "Current Fee Rate",
+    "confirm": "Confirm Remove",
+    "cancel": "Cancel",
+    "signing": "Signing..."
+  },
+  "toast": {
+    "removeSuccess": "Builder authorization removed successfully",
+    "removeError": "Failed to remove builder authorization",
+    "signError": "Signature rejected or failed"
+  }
+}

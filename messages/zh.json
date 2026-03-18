@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "Hyperliquid Builder Fee 管理器",
+    "description": "查看和管理您在 Hyperliquid 上已授权的 Builder Fee"
+  },
+  "header": {
+    "title": "HL Builder Fee",
+    "langSwitch": "English"
+  },
+  "addressInput": {
+    "placeholder": "输入钱包地址 (0x...)",
+    "queryButton": "查询",
+    "invalidAddress": "无效的以太坊地址",
+    "readOnlyHint": "当前连接钱包与查询地址不同 — 仅可查看"
+  },
+  "table": {
+    "builderAddress": "Builder 地址",
+    "name": "名称",
+    "feeRate": "费率",
+    "action": "操作",
+    "remove": "移除",
+    "unknown": "未知",
+    "noData": "未找到已授权的 Builder",
+    "loading": "加载中...",
+    "error": "获取 Builder 列表失败"
+  },
+  "dialog": {
+    "title": "移除 Builder 授权",
+    "description": "确认撤销以下 Builder 的费用授权：",
+    "builderLabel": "Builder",
+    "feeLabel": "当前费率",
+    "confirm": "确认移除",
+    "cancel": "取消",
+    "signing": "签名中..."
+  },
+  "toast": {
+    "removeSuccess": "Builder 授权已成功移除",
+    "removeError": "移除 Builder 授权失败",
+    "signError": "签名被拒绝或失败"
+  }
+}

@@ -1,0 +1,474 @@
+[
+  {
+    "address": "0x891dc6f05ad47a3c1a05da55e7a7517971faaf0d",
+    "name": "AITRADING"
+  },
+  {
+    "address": "0xe1f55f2f25884c2ddc86b6f7efa5f45b2ef04221",
+    "name": "Apexliquid"
+  },
+  {
+    "address": "0x799bb25a0dee15cc95bf3e30f0fae625c89b4af5",
+    "name": "AQUAEXCHANGE"
+  },
+  {
+    "address": "0x7056a6bc0a962b6ca37bc5da4c4c5127c81b7af3",
+    "name": "ARENA"
+  },
+  {
+    "address": "0x53a1954188fc9bf2edb45b94450100507b92fcd1",
+    "name": "Atomic"
+  },
+  {
+    "address": "0xee41f05496bc30dbd29c96bc31283c7e9f062192",
+    "name": "AURADOTMONEY"
+  },
+  {
+    "address": "0x1cc34f6af34653c515b47a83e1de70ba9b0cda1f",
+    "name": "Axiom"
+  },
+  {
+    "address": "0x1924b8561eef20e70ede628a296175d358be80e5",
+    "name": "Based"
+  },
+  {
+    "address": "0x5bc104380eeade2cb9163c2146ac636863415e3f",
+    "name": "BILLIONJSMSDX"
+  },
+  {
+    "address": "0xdf39721d2c4fc0fedc92c68e3879ba594bb64750",
+    "name": "BITGETWALLET"
+  },
+  {
+    "address": "0x23ff884fab981b7e8b5c43f56d64cd29d1fad4f7",
+    "name": "BLOCKLIQUIDITY"
+  },
+  {
+    "address": "0xfd7d89cd05e655bccd0943acd3feff41db92511e",
+    "name": "BOTFARMER1337"
+  },
+  {
+    "address": "0x4c8731897503f86a2643959cbaa1e075e84babb7",
+    "name": "Bullpen"
+  },
+  {
+    "address": "0x3fafd8c201ecfea482348553c263dd2e4e7407dd",
+    "name": "BWIN888"
+  },
+  {
+    "address": "0x6530512a6c89c7cfcebc3ba7fcd9ada5f30827a6",
+    "name": "CCXT1"
+  },
+  {
+    "address": "0x4e173918ac76acd534178cefc33d169caf344a2a",
+    "name": "CEDEHUB"
+  },
+  {
+    "address": "0x32f6940795d6d484a6d29b6b628ebaff80a0c779",
+    "name": "Cipher"
+  },
+  {
+    "address": "0x3342ee6851ef0ec3cf42658c2be3b28a905271aa",
+    "name": "Coin98"
+  },
+  {
+    "address": "0xe9935bb291ab3603b4d7862e6f19315f759aa3a4",
+    "name": "Coinpilot"
+  },
+  {
+    "address": "0xb5f659ffe0d3d2a72e63189bab89de716ac502c4",
+    "name": "Coinrule"
+  },
+  {
+    "address": "0xc73539d6cfca62128a2f5b41e6428984dc91f8df",
+    "name": "COOKINGDEV"
+  },
+  {
+    "address": "0x0b88b9c59da999443e56eaad5535ac7c4ff39ffd",
+    "name": "CREST"
+  },
+  {
+    "address": "0x67b642d2c19b4cb20681c997180ddd124e3c83ef",
+    "name": "CryptoTherapy"
+  },
+  {
+    "address": "0xb977b6625dfe3d26eefa4ac6f99ada6546586962",
+    "name": "Cwallet"
+  },
+  {
+    "address": "0x0078f290838ee72228944a716145aad0f2a384d5",
+    "name": "CYPHERDESPOT"
+  },
+  {
+    "address": "0x1922810825c90f4270048b96da7b1803cd8609ef",
+    "name": "Defiapp"
+  },
+  {
+    "address": "0x9af5148d9294b3d0a7b82ecbf55ab5b691f689aa",
+    "name": "DEFINEDFI"
+  },
+  {
+    "address": "0x50b8437b1cd2bf9cdd406e74cdff0f07ee6bb6f8",
+    "name": "DELTANEUTRAL"
+  },
+  {
+    "address": "0x7975cafdff839ed5047244ed3a0dd82a89866081",
+    "name": "Dexari"
+  },
+  {
+    "address": "0x22047776933bc123d0602ed17aaf0d2f5647df0c",
+    "name": "Dexly"
+  },
+  {
+    "address": "0x49ae63056b3a0be0b166813ee687309ab653c07c",
+    "name": "Dextrabot"
+  },
+  {
+    "address": "0x4950994884602d1b6c6d96e4fe30f58205c39395",
+    "name": "Dreamcash"
+  },
+  {
+    "address": "0x58377cf5c6d0a724dda89229a65355e33a50ffb3",
+    "name": "EASYFUN"
+  },
+  {
+    "address": "0x831ad7eb3e600a3ab8df851ce27df8d8dd6b5d9c",
+    "name": "EchoSync"
+  },
+  {
+    "address": "0xc1a2f762f67af72fd05e79afa23f8358a4d7dbaf",
+    "name": "EVplusAI"
+  },
+  {
+    "address": "0x2157f54f7a745c772e686aa691fa590b49171ec9",
+    "name": "FELIXPROTOCOL"
+  },
+  {
+    "address": "0xb5d19a1f92fcd5bfdd154d16793bb394f246cb36",
+    "name": "FLOWBOT"
+  },
+  {
+    "address": "0xb838e4d1c8bcf71fa8e63299d5aa3258c83d6adb",
+    "name": "FOMO"
+  },
+  {
+    "address": "0x0d9dab1a248f63b0a48965ba8435e4de7497a3dc",
+    "name": "Gem Wallet"
+  },
+  {
+    "address": "0xff09853a49dde85a8e7eab58abf94018fbe76116",
+    "name": "GOODCRYPTOX"
+  },
+  {
+    "address": "0x5a4661c73a342beb3a82796b31d2367878c96486",
+    "name": "GTPROTOCOL"
+  },
+  {
+    "address": "0x5ef4deeb76f87d979d0ddc8c51f5b4f65d1c972a",
+    "name": "GTR.Trade"
+  },
+  {
+    "address": "0x1be7ed5c02e9b5470c72451a801155c6972e7a98",
+    "name": "HALAFI"
+  },
+  {
+    "address": "0x4dec1eecd287e44e5231baec74d7bf4f0e9a3698",
+    "name": "HUKU"
+  },
+  {
+    "address": "0xd4850785580bfec1639df7adf5ac3dde8e22dcf7",
+    "name": "HUPZY"
+  },
+  {
+    "address": "0xe966a12bf7b93838096e4519a684519ab22df618",
+    "name": "HyperDash"
+  },
+  {
+    "address": "0xe744a93a10c209d045157ac262ab012197a5cc00",
+    "name": "HYPERETHIO"
+  },
+  {
+    "address": "0x8af3545a3988b7a46f96f9f1ae40c0e64fa493c2",
+    "name": "HyperSignals"
+  },
+  {
+    "address": "0x012e82f81e506b8f0ef69ff719a6ac65822b5924",
+    "name": "HYPERSVIP"
+  },
+  {
+    "address": "0x518d89b89ea2731973231df4de99497a45862dde",
+    "name": "HYPERSWAPX"
+  },
+  {
+    "address": "0x9aab0c4de7b6eadf5866335095594ee83c0735ad",
+    "name": "HYPERTREND"
+  },
+  {
+    "address": "0xb706f8308c838079c1af39b408f132e165e39851",
+    "name": "HYPERUI"
+  },
+  {
+    "address": "0xc74812f67eddaf2f3aed6e061eaa9168b36d7ea1",
+    "name": "HyperX"
+  },
+  {
+    "address": "0x70cf605bb180daf00c3e2f1ca3df5bb602664452",
+    "name": "HyprEarn"
+  },
+  {
+    "address": "0xcf56dd84ed85eb4929e0a76a0f2f04049b4ffc1a",
+    "name": "Infinex"
+  },
+  {
+    "address": "0x2868fc0d9786a740b491577a43502259efa78a39",
+    "name": "Insilico"
+  },
+  {
+    "address": "0x557edb253b1d7ed5f15b248a5a3fd919fa5d3c81",
+    "name": "INVO"
+  },
+  {
+    "address": "0x786a53cbf73dd90fd6f2b4cf9514b60c8411dca7",
+    "name": "Jester"
+  },
+  {
+    "address": "0x64134a9577a857bcc5dafa42e1647e1439e5f8e7",
+    "name": "JKORF"
+  },
+  {
+    "address": "0x274e3cdb7bdc4805f41a07e3348243ba3e7e5b72",
+    "name": "KATOSHI"
+  },
+  {
+    "address": "0xfb2b33c56e1f69a92a048867b3400860f190244b",
+    "name": "KRLOSIMC"
+  },
+  {
+    "address": "0x17e133500905dc6e85d9802c9e9b9120966aba27",
+    "name": "KUCOINWEB3"
+  },
+  {
+    "address": "0x4e65de9ca0abe3d36f7e3d7a7ce9f0dbe406a412",
+    "name": "LEGENDTRADE"
+  },
+  {
+    "address": "0x7e1830b1796b01f2f6a7118d50d4d02491421f32",
+    "name": "Liminal"
+  },
+  {
+    "address": "0x6d4e7f472e6a491b98cbeed327417e310ae8ce48",
+    "name": "Liquid"
+  },
+  {
+    "address": "0x24a747628494231347f4f6aead2ec14f50bcc8b7",
+    "name": "Lit"
+  },
+  {
+    "address": "0xb1d5e976a1479f8c5f5571769cd6b9f06496139d",
+    "name": "LOOKBACK"
+  },
+  {
+    "address": "0x3e0ef9ad4096c30acefbf7a996f4c19edd071286",
+    "name": "Lootbase"
+  },
+  {
+    "address": "0x42f3226007290b02c5a0b15bccbb1ba6df04f992",
+    "name": "Markets"
+  },
+  {
+    "address": "0xf944069b489f1ebff4c3c6a6014d58cbef7c7009",
+    "name": "Mass"
+  },
+  {
+    "address": "0xe95a5e31904e005066614247d309e00d8ad753aa",
+    "name": "MetaMask"
+  },
+  {
+    "address": "0xa9ab442f9dfe752dc74b666c41e7a0498baf8687",
+    "name": "METASCALP"
+  },
+  {
+    "address": "0xa0225de9250b519b59f15b5a499b6daa70fb99bf",
+    "name": "MINA"
+  },
+  {
+    "address": "0x5a3bc60b0a99a7f4fbf0d15554fa5fe88e7628c2",
+    "name": "Minara AI"
+  },
+  {
+    "address": "0x5eb46bfbf7c6004b59d67e56749e89e83c2caf82",
+    "name": "Miracle"
+  },
+  {
+    "address": "0xdc29d8532fb6f263e236b304c4b3349cc301048b",
+    "name": "MMT"
+  },
+  {
+    "address": "0xb84c7fb41ee7d8781e2b0d59eed2accd2ae99533",
+    "name": "MOONBOT"
+  },
+  {
+    "address": "0x38b176c674cd9a3b97a59b0a7045ba26a13783cb",
+    "name": "MOONTRADER"
+  },
+  {
+    "address": "0xdc2db253c4dc138e57015685d65cf237135fff00",
+    "name": "MYDEX"
+  },
+  {
+    "address": "0x1e493e7cf969fd7607a8ace7198f6c02e5ef85a4",
+    "name": "O1EXCHANGE"
+  },
+  {
+    "address": "0x4fe1141b9066f3777f4bd4d4ac9d216173031dc1",
+    "name": "Okto"
+  },
+  {
+    "address": "0x9b12e858da780a96876e3018780cf0d83359b0bb",
+    "name": "OneKey"
+  },
+  {
+    "address": "0x9b451f8941240db8bedc99bff8917a2ed9550074",
+    "name": "Origami Tech"
+  },
+  {
+    "address": "0x2e2e7c7696134f740aea7242a55b55d5cf769fab",
+    "name": "OWLYFI"
+  },
+  {
+    "address": "0xedb0a3cc02575362a088556fa3653a8a3a17aaab",
+    "name": "PADTAI"
+  },
+  {
+    "address": "0xa47d4d99191db54a4829cdf3de2417e527c3b042",
+    "name": "Pear Protocol"
+  },
+  {
+    "address": "0xa2c7b6462a22e202ef89fc06fd0eb77655803231",
+    "name": "PEERXYZ"
+  },
+  {
+    "address": "0xbeef9cf5b817b1fb533b278f9a8754ec2b3745be",
+    "name": "PERPSWLD"
+  },
+  {
+    "address": "0xb84168cf3be63c6b8dad05ff5d755e97432ff80b",
+    "name": "Phantom"
+  },
+  {
+    "address": "0x12c50cb693dfb1ee8c2a71bbbac883ae79dac9de",
+    "name": "Planemo"
+  },
+  {
+    "address": "0x151e3af3c2387a2138ccc684d1d1d78277db68a9",
+    "name": "Pulse Trader"
+  },
+  {
+    "address": "0x038a9e6803ba93d57d562e667efc35e6c0d2adef",
+    "name": "PURRPS"
+  },
+  {
+    "address": "0x0cbf655b0d22ae71fba3a674b0e1c0c7e7f975af",
+    "name": "PVP"
+  },
+  {
+    "address": "0xfe44daeb65166846fccb3f4aa7186e36247b1c1e",
+    "name": "QPAY2025"
+  },
+  {
+    "address": "0xad9be64fd7a35d99a138b87cb212baefbcdcf045",
+    "name": "Rabby"
+  },
+  {
+    "address": "0x60dc8e3dad2e4e0738e813b9cb09b9c00b5e0fc9",
+    "name": "Rainbow"
+  },
+  {
+    "address": "0x73b56567e47ff95704d6eb2918cdc507f60d4e6d",
+    "name": "RCTRDEX"
+  },
+  {
+    "address": "0x1368f4311db5807f7c7924d736adaeb83e47bafe",
+    "name": "Senpi"
+  },
+  {
+    "address": "0x47163ad3c13a280c1da8f5a90bbea9eeac75e252",
+    "name": "SIGMAENGINE"
+  },
+  {
+    "address": "0x5d2c2bd98f10616771d7b5124ad2090ba72aa43c",
+    "name": "Silhouette (Naked)"
+  },
+  {
+    "address": "0x3f24962739e6d703942dc2456e7c51c8d0ca4b70",
+    "name": "Splash"
+  },
+  {
+    "address": "0x0000000bfbf4c62c43c2e71ef0093f382bf7a7b4",
+    "name": "SuperCexy"
+  },
+  {
+    "address": "0x4ecd58def11dc3cadf7deb09f27da69d5475acb3",
+    "name": "SuperX"
+  },
+  {
+    "address": "0x36be02a397e969e010ccbd7333f4169f66b8989f",
+    "name": "Supurr.app"
+  },
+  {
+    "address": "0x4752f5d4ea2bd35ec257228074053f19bdb41e8c",
+    "name": "Tidal"
+  },
+  {
+    "address": "0x4cc8fd533c66e0e5652be6c808cb826dc878fb85",
+    "name": "TONHYPE"
+  },
+  {
+    "address": "0x999a4b5f268a8fbf33736feff360d462ad248dbf",
+    "name": "TreadFi"
+  },
+  {
+    "address": "0x9f83fe01f4a62d44e8ca471e2eeb42b5c05531d9",
+    "name": "Tria"
+  },
+  {
+    "address": "0x49791d4667e310abe173bc4989aed4f0bed837b8",
+    "name": "UNITYWALLET"
+  },
+  {
+    "address": "0x2e266a0f40e9f5bca48f5df1686aab10b1b68ec8",
+    "name": "UXUY"
+  },
+  {
+    "address": "0xbe622f92438ae55b12908b01eeace15d98ed1eec",
+    "name": "VOOI"
+  },
+  {
+    "address": "0x68c68ba58f50bdbe5c4a6faf0186b140eab2b764",
+    "name": "Wallet V"
+  },
+  {
+    "address": "0xa7bdfa320679d8e037addc907f51bdbe9f277f53",
+    "name": "WELCOMETOFATBOT1"
+  },
+  {
+    "address": "0x8cc1f9a883711644d42adc696c40a621e9517d28",
+    "name": "WICKDOTTRADE"
+  },
+  {
+    "address": "0x75982eb8b734b24b653b39e308489a428041f162",
+    "name": "WunderTrading"
+  },
+  {
+    "address": "0x0c322f69ab8d0544be3cfd54424762a4251806c5",
+    "name": "XBIT"
+  },
+  {
+    "address": "0xd58ee5dc9cb03df60843c6234644aa535b08a8b9",
+    "name": "YASHHSM"
+  },
+  {
+    "address": "0x0101fe18daad2b57359d89358a4cf069c7870162",
+    "name": "ZERS"
+  }
+]
