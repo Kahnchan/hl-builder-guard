@@ -17,7 +17,7 @@ export default function HomePage({ params }: PageProps) {
   const { locale } = use(params);
   const t = useTranslations('app');
   const tCard = useTranslations('card');
-  const [queriedAddress, setQueriedAddress] = useState('');
+  const [queriedAddress, setQueriedAddress] = useState('0xB4bb0796919c1305a698E80766f77c62f4fceA24');
 
   const { data: builders = [], isLoading, isError } = useApprovedBuilders(
     queriedAddress || undefined
@@ -32,7 +32,7 @@ export default function HomePage({ params }: PageProps) {
           <p className="text-muted-foreground text-sm">{t('description')}</p>
         </div>
 
-        <AddressInput onQuery={setQueriedAddress} queriedAddress={queriedAddress} />
+        <AddressInput onQuery={setQueriedAddress} queriedAddress={queriedAddress} defaultValue={queriedAddress} />
 
         {queriedAddress && (
           <Card>

@@ -12,12 +12,13 @@ import { isAddress } from 'viem';
 interface AddressInputProps {
   onQuery: (address: string) => void;
   queriedAddress: string;
+  defaultValue?: string;
 }
 
-export function AddressInput({ onQuery, queriedAddress }: AddressInputProps) {
+export function AddressInput({ onQuery, queriedAddress, defaultValue = '' }: AddressInputProps) {
   const t = useTranslations('addressInput');
   const { address: walletAddress } = useAccount();
-  const [input, setInput] = useState('');
+  const [input, setInput] = useState(defaultValue);
   const [error, setError] = useState('');
 
   // Auto-fill when wallet connects

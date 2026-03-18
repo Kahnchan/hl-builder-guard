@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin']
 const locales = ['en', 'zh'];
 
 export const metadata: Metadata = {
-  title: 'Hyperliquid Builder Guard',
+  title: 'Hyperliquid Builder Lens',
   description: 'See which builders can charge fees on your Hyperliquid trades — revoke any approval instantly.',
 };
 
